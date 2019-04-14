@@ -1,13 +1,13 @@
-#Characteristics
-38+
-40+
-37+
+#Characteristics Rolls
+38
+40
 37
-40+
+37
+40
 35
-37+
-40+
-38+
+37
+40
+38
 
 #Forge World
 Forge worlds, such as the Lathe worlds of the Calixis Sector, are the beating iron heart of the Imperium and sovereign domains of the Priesthood of Mars. They are given over to the demands of vast macro-industries too vital or rare to be entrusted to the petty domains of the Imperial Governors of hive worlds, and are eternally hungry for new resources to consume. A forge world’s wheels never cease to turn: the reactors blaze and foundries thunder unendingly for millennia, turning out refined materials and technologies to meet the Imperium’s needs. Forge worlds are far more than the sum of their continent-spanning manufactories, however. Each is blessed with a higher level of technological advancement than the wider Imperium as a whole, and many arcane wonders are commonplace in their baroque labyrinths of ferrocrete and steel.
