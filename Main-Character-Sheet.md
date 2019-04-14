@@ -68,7 +68,7 @@ Dodge |Ag|x||||3
 Drive |Ag|||||3
 Evaluate |Int|x||||12
 Forbidden Lore (ArchoeTech) |Int|x||||12
-Forbidden Lore (Adeptus Mechanicus) |x|||||12
+Forbidden Lore (Adeptus Mechanicus) |Int|x||||12
 Gamble |Int|x||||12
 Inquiry |Fel|x||||3
 Interrogation |WP|||||4
