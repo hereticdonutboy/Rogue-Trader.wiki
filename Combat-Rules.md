@@ -1,7 +1,5 @@
 ###### List of actions is on page 238
 
-Actions 
-
 ## Full Auto Burst
 Type: Full Action
 Subtype: Attack, Ranged
