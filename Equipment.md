@@ -1,0 +1,1 @@
+![Weapons Table](https://i.imgur.com/9Lpz7HM.png)
