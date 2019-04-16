@@ -11,6 +11,8 @@
 
 **Motivation:** Renown
 
+**Insanity:** 8
+
 #### Experience Points
 XP to Spend | Total XP Spent
 ------------|---------------
