@@ -13,6 +13,8 @@
 
 **Insanity:** 8
 
+**Profit Factor:** 41
+
 #### Experience Points
 XP to Spend | Total XP Spent
 ------------|---------------
