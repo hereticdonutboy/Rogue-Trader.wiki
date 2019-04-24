@@ -22,3 +22,6 @@ Fate points are recovered at the start of the next session or under special circ
 
 ## Burning Fate Points
 Burning a fate point is a permanent use of a fate point, and can be used to save a character from something that would normally kill them. This reduces the players total fate points by 1. You can burn a fate point even if you have 0 fate points at the time. 
+
+# Combat rules
+[For Combat rules, go here](https://github.com/hereticdonutboy/Rogue-Trader/wiki/Combat-Rules)
