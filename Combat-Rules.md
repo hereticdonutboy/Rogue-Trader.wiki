@@ -34,7 +34,133 @@ Suppressing Fire | Full | Attack, Ranged | Force opponents to take cover, –20 
 Tactical Advance | Full | Concentration, Movement | Move from cover to cover. 
 Use a Skill | Varies | Concentration, Miscellaneous | You may use a Skill.
 
-## Full Auto Burst
+## Extended descriptions
+
+### Aim
+
+Type: half or full action
+
+Subtype: Concentration
+
+* Half grants +10, Full grants +20
+* Attack action must follow
+* Reactions cancel the effect
+* Works for melee and ranged
+------
+### All Out Attack
+
+Type: Full Action
+
+Subtype: Attack, Melee
+
+* +20 to Weapon Tests 
+* Cannot Dodge or Parry till next turn
+------
+
+### Brace Heavy Weapon
+
+Type: Half Action
+
+Subtype: Miscellaneous
+
+* Must be done before firing a heavy weapon
+     * -30 to test otherwise
+* Moving cancels benefit
+     * Can turn 45 degrees without canceling benefits
+------
+
+### Called Shot
+
+Type: Full Action
+
+Subtype: Attack, Concentration, Melee or Ranged
+
+* -20 to Attack
+* Attacks a specific body location
+------
+
+### Charge
+
+Type: Full Action
+
+Subtype: Attack, Concentration, Melee or Ranged
+
+* Single Attack
+* target must be at least 4 meters away
+     * Must also be within charge range (pg 265)
+     * Must be a straight line to target
+* +10 to melee Attack
+* If Attacker is unarmed, they may make a grapple check (pg 246)
+------
+
+### Defensive Stance
+
+Type: Full Action
+
+Subtype: Concentration, Melee
+
+* +1 Reaction
+* opponents suffer -20 on weapon skill tests 
+------
+
+### Delay
+
+Type: Half Action
+
+Subtype: Miscellaneous
+
+* Players turn ends
+* Second half of player's turn can be used any time before their next Turn
+* If they do not use it, they lose it
+* Opposed Agility Test if two characters try to use it at the same time
+------
+
+### Disengage
+
+Type: Full Action
+
+Subtype: Movement
+
+* May move half distance
+* Opponents that were engaged with the character do not gain free attacks 
+------
+
+### Dodge
+
+Type: Reaction
+
+Subtype: Movement
+
+* Can be triggered on hit 
+* Attacked character makes a dodge test 
+* Pass == no damage; fail == normal damage
+* On attacks with multiple attacks, each degree of success is a dodged hit'
+* On AoE attacks the character will move out of the range of the attack
+     * If this move would be more than the character's agility score in meters, they fail
+------
+
+### Feint
+
+Type: Half Action
+
+Subtype: Melee
+
+* Attacker and Target make Opposed Weapon Skill Test
+* On success, the attackers next attack cannot be dodged or parried
+* Next action must be a Standard Attack
+------
+
+### 
+
+Type:
+
+Subtype: 
+
+* 
+------
+
+
+### Full Auto Burst
 
 Type: Full Action
 
